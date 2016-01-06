@@ -1,7 +1,7 @@
 Modifying a sub on the go
 -------------------------
 
-Here's an example of how to modify a sub on the go. Let `rspec_match_result` be the sub:
+Here's an example of how to modify a sub on the go. Let `rspec_match_result` be the sub. Steps follow.
 
 1. Cd to sub's directory **inside your current project**:
 
