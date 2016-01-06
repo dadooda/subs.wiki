@@ -46,5 +46,3 @@ That's it for the sub update. Now, in other projects using the updated sub, you 
 ```sh
 $ git submodule update --remote
 ```
-
-All done!
