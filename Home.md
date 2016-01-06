@@ -1,4 +1,3 @@
-Subs wiki
-=========
+Available documents:
 
 * [Common procedures](../Common-procedures)
