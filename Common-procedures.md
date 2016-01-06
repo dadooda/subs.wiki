@@ -10,7 +10,7 @@ Here's an example of how to modify a sub on the go. Let `rspec_match_result` be 
     $ cd vendor/subs/rspec_match_result
     ```
 
-2. **Install** sub's development **bundle**:
+2. **Install** sub's **development bundle**:
 
     ```sh
     $ bundle install --path vendor/bundle
