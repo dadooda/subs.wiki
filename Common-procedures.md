@@ -1,6 +1,3 @@
-Common procedures
-=================
-
 Modifying a sub on the go
 -------------------------
 
