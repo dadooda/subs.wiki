@@ -1,1 +1,4 @@
-Welcome to the subs wiki!
+Subs wiki
+=========
+
+* [Common procedures](../Common-procedures)
