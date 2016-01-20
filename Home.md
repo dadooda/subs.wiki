@@ -1,3 +1,3 @@
 Available documents:
 
-* [Common procedures](../Common-procedures)
+* [Common procedures](Common-procedures)
